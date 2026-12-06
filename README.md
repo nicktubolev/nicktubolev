@@ -12,9 +12,9 @@ Backend-leaning full-stack engineer in Warsaw. I build production software in Ty
 
 ### Projects by area
 
-**Web apps:** [ordify-backend](https://github.com/nicktubolev/ordify-backend) · [ordify-frontend](https://github.com/nicktubolev/ordify-frontend) · [quotly-chat](https://github.com/nicktubolev/quotly-chat) · [ai-notetaker-frontend](https://github.com/nicktubolev/ai-notetaker-frontend) · [amazon-lite](https://github.com/nicktubolev/amazon-lite) · [weatherapi](https://github.com/nicktubolev/weatherapi) · [serverless-poc](https://github.com/nicktubolev/serverless-poc) · [jwt-auth](https://github.com/nicktubolev/jwt-auth) · [medicines-delivery-app-fullstack](https://github.com/nicktubolev/medicines-delivery-app-fullstack)
+**Web apps:** [ordify-backend](https://github.com/nicktubolev/ordify-backend) · [ordify-frontend](https://github.com/nicktubolev/ordify-frontend) · [amazon-lite](https://github.com/nicktubolev/amazon-lite) · [weatherapi](https://github.com/nicktubolev/weatherapi) · [serverless-poc](https://github.com/nicktubolev/serverless-poc)
 
-**AI and data:** [computer-vision-shevrons](https://github.com/nicktubolev/computer-vision-shevrons) · [movie-success-predictor](https://github.com/nicktubolev/movie-success-predictor) · [movies-data-warehouse-etl](https://github.com/nicktubolev/movies-data-warehouse-etl) · [sleep-disorder-analysis](https://github.com/nicktubolev/sleep-disorder-analysis)
+**AI and data:** [movie-success-predictor](https://github.com/nicktubolev/movie-success-predictor) · [movies-data-warehouse-etl](https://github.com/nicktubolev/movies-data-warehouse-etl) · [sleep-disorder-analysis](https://github.com/nicktubolev/sleep-disorder-analysis)
 
 **Games and small apps:** [reversi-game](https://github.com/nicktubolev/reversi-game) · [quizzical](https://github.com/nicktubolev/quizzical) · [portfolio](https://github.com/nicktubolev/portfolio)
 
