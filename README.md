@@ -16,7 +16,7 @@ Backend-leaning full-stack engineer in Warsaw. I build production software in Ty
 
 **AI and data:** [movie-success-predictor](https://github.com/nicktubolev/movie-success-predictor) · [movies-data-warehouse-etl](https://github.com/nicktubolev/movies-data-warehouse-etl) · [sleep-disorder-analysis](https://github.com/nicktubolev/sleep-disorder-analysis)
 
-**Games and small apps:** [reversi-game](https://github.com/nicktubolev/reversi-game) · [quizzical](https://github.com/nicktubolev/quizzical) · [portfolio](https://github.com/nicktubolev/portfolio)
+**Games:** [reversi-game](https://github.com/nicktubolev/reversi-game) · [quizzical](https://github.com/nicktubolev/quizzical)
 
 **University** (Kyiv Polytechnic Institute, University of Zagreb exchange): [all coursework](https://github.com/nicktubolev?tab=repositories&q=topic%3Auniversity)
 
