@@ -8,7 +8,7 @@ Backend-leaning full-stack engineer in Warsaw. I build production software in Ty
 
 - [**multi-tenant-rbac-core**](https://github.com/nicktubolev/multi-tenant-rbac-core): my bachelor's thesis. A reusable multi-tenant server core with hierarchical RBAC: tenant isolation down to the ORM, permissions inherited through an organization tree, and cached effective permissions invalidated across instances. NestJS, Prisma 7, PostgreSQL, Redis.
 - [**ai-desktop-copilot**](https://github.com/nicktubolev/ai-desktop-copilot): a macOS copilot that floats over your work. Ask by typing, by capturing the screen or by recording audio, transcribed on-device; answers come from Codex or Claude Code. Tauri, Rust, React.
-- [**claude-code-plugins**](https://github.com/nicktubolev/claude-code-plugins): Claude Code skills and hooks I use every day: a tracker-agnostic ticket-to-PR flow, fresh-context PR review, design probes and session checkpoints.
+- [**claude-code-plugins**](https://github.com/nicktubolev/claude-code-plugins): Claude Code skills and hooks I use every day
 
 ### Projects by area
 
